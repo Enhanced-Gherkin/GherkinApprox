@@ -1,0 +1,177 @@
+{
+  "timestamp": "2026-07-31T13-51-38-878Z",
+  "summary": {
+    "totalTests": 20,
+    "passed": 20,
+    "failed": 0,
+    "sumDurationMs": 128998,
+    "avgPeakMemoryMB": 80.59,
+    "maxPeakMemoryMB": 83.93,
+    "avgCpuUserPercent": 1.72,
+    "avgCpuSystemPercent": 0.12,
+    "maxCpuUserPercent": 5.68,
+    "maxCpuSystemPercent": 0.56
+  },
+  "testResults": [
+    {
+      "testName": "Kilograms to grams | kilograms_to_grams - 1",
+      "status": "passed",
+      "durationMs": 6224,
+      "peakMemoryMB": 83.91,
+      "cpuUserPercent": 2.76,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | meters_to_kilometers - 1",
+      "status": "passed",
+      "durationMs": 5778,
+      "peakMemoryMB": 83.93,
+      "cpuUserPercent": 5.68,
+      "cpuSystemPercent": 0.54
+    },
+    {
+      "testName": "Kilograms to grams | kilometers_to_meters - 1",
+      "status": "passed",
+      "durationMs": 5735,
+      "peakMemoryMB": 75.97,
+      "cpuUserPercent": 1.36,
+      "cpuSystemPercent": 0.28
+    },
+    {
+      "testName": "Kilograms to grams | meters_to_centimeters - 1",
+      "status": "passed",
+      "durationMs": 5749,
+      "peakMemoryMB": 76.95,
+      "cpuUserPercent": 0.56,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | centimeters_to_meters - 1",
+      "status": "passed",
+      "durationMs": 5748,
+      "peakMemoryMB": 77.98,
+      "cpuUserPercent": 0.26,
+      "cpuSystemPercent": 0.54
+    },
+    {
+      "testName": "Kilograms to grams | meters_to_millimeters - 1",
+      "status": "passed",
+      "durationMs": 5718,
+      "peakMemoryMB": 78.84,
+      "cpuUserPercent": 1.1,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | celsius_to_fahrenheit - 1",
+      "status": "passed",
+      "durationMs": 5765,
+      "peakMemoryMB": 79.67,
+      "cpuUserPercent": 1.08,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | fahrenheit_to_celsius - 1",
+      "status": "passed",
+      "durationMs": 5735,
+      "peakMemoryMB": 80.55,
+      "cpuUserPercent": 1.1,
+      "cpuSystemPercent": 0.26
+    },
+    {
+      "testName": "Kilograms to grams | kelvin_to_celsius - 1",
+      "status": "passed",
+      "durationMs": 5730,
+      "peakMemoryMB": 80.57,
+      "cpuUserPercent": 3.8,
+      "cpuSystemPercent": 0.56
+    },
+    {
+      "testName": "Kilograms to grams | alphabetic_string - 1",
+      "status": "passed",
+      "durationMs": 5764,
+      "peakMemoryMB": 79.53,
+      "cpuUserPercent": 1.37,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | symbols - 1",
+      "status": "passed",
+      "durationMs": 5766,
+      "peakMemoryMB": 79.4,
+      "cpuUserPercent": 1.61,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | negative_mass - 1",
+      "status": "passed",
+      "durationMs": 5746,
+      "peakMemoryMB": 79.42,
+      "cpuUserPercent": 1.64,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | negative_length - 1",
+      "status": "passed",
+      "durationMs": 5785,
+      "peakMemoryMB": 80.32,
+      "cpuUserPercent": 1.62,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | negative_kelvin - 1",
+      "status": "passed",
+      "durationMs": 5764,
+      "peakMemoryMB": 80.91,
+      "cpuUserPercent": 1.35,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | below_absolute_zero_celsius - 1",
+      "status": "passed",
+      "durationMs": 6233,
+      "peakMemoryMB": 81.45,
+      "cpuUserPercent": 0.99,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | below_absolute_zero_fahrenheit - 1",
+      "status": "passed",
+      "durationMs": 5767,
+      "peakMemoryMB": 82.24,
+      "cpuUserPercent": 0.81,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | result_added - 1",
+      "status": "passed",
+      "durationMs": 5759,
+      "peakMemoryMB": 83.44,
+      "cpuUserPercent": 0.82,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | three_conversions - 1",
+      "status": "passed",
+      "durationMs": 16598,
+      "peakMemoryMB": 83.47,
+      "cpuUserPercent": 0.94,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | history_cleared - 1",
+      "status": "passed",
+      "durationMs": 7866,
+      "peakMemoryMB": 83.31,
+      "cpuUserPercent": 3.98,
+      "cpuSystemPercent": 0
+    },
+    {
+      "testName": "Kilograms to grams | invalid_input_skipped - 1",
+      "status": "passed",
+      "durationMs": 5768,
+      "peakMemoryMB": 79.87,
+      "cpuUserPercent": 1.63,
+      "cpuSystemPercent": 0.26
+    }
+  ]
+}
